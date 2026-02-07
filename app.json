@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "chat-mobile",
-    "slug": "chat-mobile",
+    "name": "Chat App",
+    "slug": "chat-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,7 +10,7 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#2196f3"
     },
     "ios": {
       "supportsTablet": true
@@ -18,13 +18,20 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#2196f3"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "apiUrl": "https://chat.maximoph.co/api",
+      "wsUrl": "wss://chat.maximoph.co/ws"
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
